@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cart | Threadline</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page page--cart">
+
+  <header class="navbar">
+    <a href="index.html" class="navbar__logo">Threadline</a>
+    <nav aria-label="Main navigation">
+      <ul class="navbar__links">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="shop.html" class="nav__link">Shop</a></li>
+        <li><a href="index.html#about" class="nav__link">About us</a></li>
+        <li><a href="index.html#contact" class="nav__link">Contact us</a></li>
+        <li><a href="cart.html" class="nav__link" aria-current="page">Cart</a></li>
+      </ul>
+    </nav>
+    <div class="navbar__actions">
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle light/dark theme">Theme</button>
+      <a href="shop.html" class="btn btn--primary">Shop Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner"><h1 class="page-banner__title">Your Cart</h1></section>
+
+    <section class="cart">
+      <div class="cart__items">
+        <table class="cart-table">
+          <thead><tr><th>Product</th><th>Price</th><th>Quantity</th><th>Total</th><th><span class="visually-hidden">Remove</span></th></tr></thead>
+          <tbody>
+          <tr class="cart-row">
+            <td class="cart-row__item"><img src="images/oversized-black-hoodie-80x96.jpg" width="80" height="96" alt="Black hoodie" class="cart-row__img"><div><a href="product.html">Oversized Black Hoodie</a><p>Size M</p></div></td>
+            <td>EGP 890</td>
+            <td><input type="number" min="1" max="10" value="1" aria-label="Quantity for Oversized Black Hoodie"></td>
+            <td>EGP 890</td>
+            <td><button type="button" class="link-btn" aria-label="Remove Oversized Black Hoodie">Remove</button></td>
+          </tr>
+          <tr class="cart-row">
+            <td class="cart-row__item"><img src="images/classic-white-tee-80x96.jpg" width="80" height="96" alt="White T-shirt" class="cart-row__img"><div><a href="product.html">Classic White Tee</a><p>Size L</p></div></td>
+            <td>EGP 350</td>
+            <td><input type="number" min="1" max="10" value="2" aria-label="Quantity for Classic White Tee"></td>
+            <td>EGP 700</td>
+            <td><button type="button" class="link-btn" aria-label="Remove Classic White Tee">Remove</button></td>
+          </tr>
+          </tbody>
+        </table>
+        <a href="shop.html" class="btn btn--outline">Continue shopping</a>
+      </div>
+
+      <aside class="summary">
+        <h2 class="summary__title">Order summary</h2>
+        <dl class="summary__list">
+          <div><dt>Subtotal</dt><dd>EGP 1,590</dd></div>
+          <div><dt>Shipping</dt><dd>EGP 60</dd></div>
+          <div class="summary__total"><dt>Total</dt><dd>EGP 1,650</dd></div>
+        </dl>
+        <form class="checkout">
+          <label>Full name <input type="text" name="name" required></label>
+          <label>Phone <input type="tel" name="phone" required></label>
+          <label>Address <textarea name="address" rows="3" required></textarea></label>
+          <label>Payment
+            <select name="payment"><option>Cash on delivery</option><option>Credit / debit card</option></select>
+          </label>
+          <label>Promo code <input type="text" name="promo"></label>
+          <button type="submit" class="btn btn--primary">Place order</button>
+        </form>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer__brand">
+      <a href="index.html" class="navbar__logo">Threadline</a>
+      <p>Simple, comfortable everyday clothing.</p>
+    </div>
+    <div class="footer__col"><h4>Shop</h4><ul>
+      <li><a href="shop.html">All products</a></li><li><a href="shop.html">T-shirts</a></li>
+      <li><a href="shop.html">Hoodies</a></li><li><a href="shop.html">Pants</a></li></ul></div>
+    <div class="footer__col"><h4>Company</h4><ul>
+      <li><a href="index.html#about">About us</a></li><li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="index.html#reviews">Reviews</a></li></ul></div>
+    <div class="footer__col"><h4>Support</h4><ul>
+      <li><a href="cart.html">Your cart</a></li><li><a href="index.html#faq">Shipping</a></li><li><a href="index.html#faq">Returns</a></li></ul></div>
+    <div class="footer__col"><h4>Contact</h4><ul>
+      <li><a href="mailto:hello@threadline.com">hello@threadline.com</a></li>
+      <li><a href="tel:+200000000000">+20 000 000 0000</a></li>
+      <li>Alexandria, Egypt</li></ul></div>
+    <p class="footer__social">New collection updates from Threadline.</p>
+    <p class="footer__copy">&copy; 2026 Threadline. All rights reserved.</p>
+  </footer>
+</body>
+</html>

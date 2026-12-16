@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Threadline</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page page--shop">
+
+  <header class="navbar">
+    <a href="index.html" class="navbar__logo">Threadline</a>
+    <nav aria-label="Main navigation">
+      <ul class="navbar__links">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="shop.html" class="nav__link" aria-current="page">Shop</a></li>
+        <li><a href="index.html#about" class="nav__link">About us</a></li>
+        <li><a href="index.html#contact" class="nav__link">Contact us</a></li>
+        <li><a href="cart.html" class="nav__link">Cart</a></li>
+      </ul>
+    </nav>
+    <div class="navbar__actions">
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle light/dark theme">Theme</button>
+      <a href="shop.html" class="btn btn--primary">Shop Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1 class="page-banner__title">Shop All Clothing</h1>
+      <p class="page-banner__text">Soft, simple pieces for every day.</p>
+    </section>
+
+    <section class="shop">
+      <aside class="filters" aria-label="Filters">
+        <h2 class="filters__title">Filters</h2>
+        <form class="filters__form">
+          <fieldset><legend>Category</legend>
+            <label><input type="checkbox" name="cat" value="T-Shirts"> T-Shirts</label>
+            <label><input type="checkbox" name="cat" value="Hoodies"> Hoodies</label>
+            <label><input type="checkbox" name="cat" value="Pants"> Pants</label>
+            <label><input type="checkbox" name="cat" value="Jackets"> Jackets</label>
+          </fieldset>
+          <fieldset><legend>Size</legend>
+            <label><input type="checkbox" name="size" value="S"> S</label>
+            <label><input type="checkbox" name="size" value="M"> M</label>
+            <label><input type="checkbox" name="size" value="L"> L</label>
+            <label><input type="checkbox" name="size" value="XL"> XL</label>
+          </fieldset>
+          <label class="filters__price">Max price: <output id="price-output">1500</output> EGP
+            <input type="range" id="price-range" name="price" min="200" max="1500" value="1500">
+          </label>
+          <button type="reset" class="btn btn--outline btn--sm">Clear filters</button>
+        </form>
+      </aside>
+
+      <div class="shop__results">
+        <div class="shop__toolbar">
+          <label for="search" class="visually-hidden">Search products</label>
+          <input type="search" id="search" placeholder="Search products">
+          <label for="sort" class="visually-hidden">Sort by</label>
+          <select id="sort">
+            <option>Newest</option><option>Price: low to high</option><option>Price: high to low</option>
+          </select>
+        </div>
+        <div class="product-grid">
+           <p>Loading products...</p>
+        <!-- <article class="product-card" data-category="T-Shirts">
+          <a href="product.html" class="product-card__link">
+            <img src="images/classic-white-tee-280x340.jpg" width="280" height="340" alt="Model wearing a white T-shirt against a studio background" class="product-card__img">
+            <h3 class="product-card__name">Classic White Tee</h3>
+          </a>
+          <p class="product-card__cat">T-Shirts</p>
+          <p class="product-card__price">EGP 350</p>
+          <button type="button" class="btn btn--primary btn--sm add-to-cart">Add to cart</button>
+        </article>
+        <article class="product-card" data-category="Hoodies">
+          <a href="product.html" class="product-card__link">
+            <img src="images/oversized-black-hoodie-280x340.jpg" width="280" height="340" alt="Model wearing a black hoodie against a light background" class="product-card__img">
+            <h3 class="product-card__name">Oversized Black Hoodie</h3>
+          </a>
+          <p class="product-card__cat">Hoodies</p>
+          <p class="product-card__price">EGP 890</p>
+          <button type="button" class="btn btn--primary btn--sm add-to-cart">Add to cart</button>
+        </article>
+        <article class="product-card" data-category="Pants">
+          <a href="product.html" class="product-card__link">
+            <img src="images/relaxed-cargo-pants-280x340.jpg" width="280" height="340" alt="Model wearing relaxed blue jeans" class="product-card__img">
+            <h3 class="product-card__name">Relaxed Cargo Pants</h3>
+          </a>
+          <p class="product-card__cat">Pants</p>
+          <p class="product-card__price">EGP 750</p>
+          <button type="button" class="btn btn--primary btn--sm add-to-cart">Add to cart</button>
+        </article>
+        <article class="product-card" data-category="Jackets">
+          <a href="product.html" class="product-card__link">
+            <img src="images/washed-denim-jacket-280x340.jpg" width="280" height="340" alt="Model wearing a light denim jacket" class="product-card__img">
+            <h3 class="product-card__name">Washed Denim Jacket</h3>
+          </a>
+          <p class="product-card__cat">Jackets</p>
+          <p class="product-card__price">EGP 1250</p>
+          <button type="button" class="btn btn--primary btn--sm add-to-cart">Add to cart</button>
+        </article>
+        <article class="product-card" data-category="T-Shirts">
+          <a href="product.html" class="product-card__link">
+            <img src="images/everyday-polo-280x340.jpg" width="280" height="340" alt="Model wearing a dark polo shirt" class="product-card__img">
+            <h3 class="product-card__name">Everyday Polo</h3>
+          </a>
+          <p class="product-card__cat">T-Shirts</p>
+          <p class="product-card__price">EGP 420</p>
+          <button type="button" class="btn btn--primary btn--sm add-to-cart">Add to cart</button>
+        </article>
+        <article class="product-card" data-category="Hoodies">
+          <a href="product.html" class="product-card__link">
+            <img src="images/fleece-zip-hoodie-280x340.jpg" width="280" height="340" alt="Model wearing a dark fleece hoodie" class="product-card__img">
+            <h3 class="product-card__name">Fleece Zip Hoodie</h3>
+          </a>
+          <p class="product-card__cat">Hoodies</p>
+          <p class="product-card__price">EGP 950</p>
+          <button type="button" class="btn btn--primary btn--sm add-to-cart">Add to cart</button>
+        </article>
+        <article class="product-card" data-category="Pants">
+          <a href="product.html" class="product-card__link">
+            <img src="images/straight-fit-jeans-280x340.jpg" width="280" height="340" alt="Model wearing straight-fit jeans" class="product-card__img">
+            <h3 class="product-card__name">Straight Fit Jeans</h3>
+          </a>
+          <p class="product-card__cat">Pants</p>
+          <p class="product-card__price">EGP 820</p>
+          <button type="button" class="btn btn--primary btn--sm add-to-cart">Add to cart</button>
+        </article>
+        <article class="product-card" data-category="Jackets">
+          <a href="product.html" class="product-card__link">
+            <img src="images/light-bomber-jacket-280x340.jpg" width="280" height="340" alt="Model wearing a black bomber jacket" class="product-card__img">
+            <h3 class="product-card__name">Light Bomber Jacket</h3>
+          </a>
+          <p class="product-card__cat">Jackets</p>
+          <p class="product-card__price">EGP 1100</p>
+          <button type="button" class="btn btn--primary btn--sm add-to-cart">Add to cart</button>
+        </article> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer__brand">
+      <a href="index.html" class="navbar__logo">Threadline</a>
+      <p>Simple, comfortable everyday clothing.</p>
+    </div>
+    <div class="footer__col"><h4>Shop</h4><ul>
+      <li><a href="shop.html">All products</a></li><li><a href="shop.html">T-shirts</a></li>
+      <li><a href="shop.html">Hoodies</a></li><li><a href="shop.html">Pants</a></li></ul></div>
+    <div class="footer__col"><h4>Company</h4><ul>
+      <li><a href="index.html#about">About us</a></li><li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="index.html#reviews">Reviews</a></li></ul></div>
+    <div class="footer__col"><h4>Support</h4><ul>
+      <li><a href="cart.html">Your cart</a></li><li><a href="index.html#faq">Shipping</a></li><li><a href="index.html#faq">Returns</a></li></ul></div>
+    <div class="footer__col"><h4>Contact</h4><ul>
+      <li><a href="mailto:hello@threadline.com">hello@threadline.com</a></li>
+      <li><a href="tel:+200000000000">+20 000 000 0000</a></li>
+      <li>Alexandria, Egypt</li></ul></div>
+    <p class="footer__social">New collection updates from Threadline.</p>
+    <p class="footer__copy">&copy; 2026 Threadline. All rights reserved.</p>
+  </footer>
+</body>
+</html>

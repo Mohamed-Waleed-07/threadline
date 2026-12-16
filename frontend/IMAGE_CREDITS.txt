@@ -1,0 +1,38 @@
+Threadline Phase 1 image sources
+
+All photos below were downloaded from Pexels and cropped locally for the existing image slots. The Pexels page provides its current license and download options.
+
+Hero:
+https://www.pexels.com/photo/male-fashion-model-posing-in-front-of-a-fence-7904081/
+
+White T-shirt product and category:
+https://www.pexels.com/photo/man-in-white-t-shirt-and-jeans-17858293/
+
+Black hoodie category, product card, and main product image:
+https://www.pexels.com/photo/a-man-in-a-black-hoodie-8499029/
+
+Jeans and pants:
+https://www.pexels.com/photo/model-posing-in-jeans-20227837/
+
+Denim jacket:
+https://www.pexels.com/photo/a-man-wearing-denim-jacket-11027393/
+
+Feature image (denim jacket):
+https://www.pexels.com/photo/a-man-wearing-denim-jacket-11027393/
+
+Everyday polo:
+https://www.pexels.com/photo/studio-portrait-of-a-male-model-wearing-a-polo-shirt-22719305/
+
+Bomber jacket and featured slider:
+https://www.pexels.com/photo/handsome-man-in-black-bomber-jacket-and-blue-denim-jeans-6033023/
+
+Additional hoodie and jeans gallery crops:
+https://www.pexels.com/photo/portrait-of-man-in-black-hoodie-21356456/
+https://www.pexels.com/photo/slim-model-in-jeans-15405768/
+https://www.pexels.com/photo/a-man-in-black-hoodie-6963934/
+
+Review avatars (Unsplash; these are sample/demo reviewer portraits):
+Lina Hassan: https://unsplash.com/photos/a-woman-smiling-and-posing-VIpzYdCJNgs
+Omar Khaled: https://unsplash.com/photos/a-smiling-man-with-a-beard-in-a-casual-setting-DvxlgRgX_Fo
+Mariam Adel: https://unsplash.com/photos/a-woman-with-a-smile-on-her-face-lh9_ATRPKJQ
+Youssef Samir: https://unsplash.com/photos/close-up-photo-of-man-in-white-shirt-smiling-while-taking-photo-tXNjCm4bN8Y

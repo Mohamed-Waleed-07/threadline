@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage Products | Threadline</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/manage.js" defer></script>
+</head>
+<body class="page page--manage">
+  <header class="navbar" style="position: static; border-bottom: 1px solid var(--line);">
+    <a href="index.html" class="navbar__logo">Threadline</a>
+    <nav aria-label="Main navigation">
+      <ul class="navbar__links">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="shop.html" class="nav__link">Shop</a></li>
+        <li><a href="manage.html" class="nav__link" aria-current="page">Manage</a></li>
+        <li><a href="cart.html" class="nav__link">Cart</a></li>
+      </ul>
+    </nav>
+    <div class="navbar__actions">
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">Dark mode</button>
+    </div>
+  </header>
+
+  <main style="max-width: 1120px; margin: 0 auto; padding: 48px 24px; display: grid; gap: 48px;">
+    <section>
+      <p class="section__kicker">Catalog Admin</p>
+      <h1 class="section__title" id="form-heading">Add New Product</h1>
+
+      <form id="manage-form" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 24px; padding: 24px; border: 1px solid var(--line);">
+        <label style="display: grid; gap: 6px;">
+          <span>Product Slug ID *</span>
+          <input type="text" id="prod-id" name="id" placeholder="e.g. linen-summer-shirt" required style="padding: 10px; border: 1px solid var(--line); background: transparent; color: inherit;">
+        </label>
+
+        <label style="display: grid; gap: 6px;">
+          <span>Product Name *</span>
+          <input type="text" id="prod-name" name="name" placeholder="e.g. Linen Summer Shirt" required style="padding: 10px; border: 1px solid var(--line); background: transparent; color: inherit;">
+        </label>
+
+        <label style="display: grid; gap: 6px;">
+          <span>Category *</span>
+          <select id="prod-category" name="category" required style="padding: 10px; border: 1px solid var(--line); background: var(--bg, #fff); color: inherit;">
+            <option value="T-Shirts">T-Shirts</option>
+            <option value="Hoodies">Hoodies</option>
+            <option value="Pants">Pants</option>
+            <option value="Jackets">Jackets</option>
+          </select>
+        </label>
+
+        <label style="display: grid; gap: 6px;">
+          <span>Price (EGP) *</span>
+          <input type="number" id="prod-price" name="price" min="0" step="1" placeholder="450" required style="padding: 10px; border: 1px solid var(--line); background: transparent; color: inherit;">
+        </label>
+
+        <label style="display: grid; gap: 6px;">
+          <span>Sizes (comma-separated) *</span>
+          <input type="text" id="prod-sizes" name="sizes" value="S, M, L, XL" required style="padding: 10px; border: 1px solid var(--line); background: transparent; color: inherit;">
+        </label>
+
+        <label style="display: grid; gap: 6px;">
+          <span>Colors (comma-separated) *</span>
+          <input type="text" id="prod-colors" name="colors" value="Black, White" required style="padding: 10px; border: 1px solid var(--line); background: transparent; color: inherit;">
+        </label>
+
+        <label style="display: grid; gap: 6px;">
+          <span>Image Path or URL *</span>
+          <input type="text" id="prod-image" name="image" value="images/classic-white-tee-280x340.jpg" required style="padding: 10px; border: 1px solid var(--line); background: transparent; color: inherit;">
+        </label>
+
+        <label style="display: grid; gap: 6px;">
+          <span>Stock</span>
+          <input type="number" id="prod-stock" name="stock" min="0" value="15" style="padding: 10px; border: 1px solid var(--line); background: transparent; color: inherit;">
+        </label>
+
+        <label style="display: grid; gap: 6px; grid-column: 1 / -1;">
+          <span>Description *</span>
+          <textarea id="prod-description" name="description" rows="2" placeholder="Short product description..." required style="padding: 10px; border: 1px solid var(--line); background: transparent; color: inherit;"></textarea>
+        </label>
+
+        <div style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+          <button type="submit" id="submit-btn" class="btn btn--dark">Add Product</button>
+          <button type="button" id="cancel-edit-btn" class="btn btn--light" hidden>Cancel Edit</button>
+          <span id="manage-status" role="status" style="font-size: 14px;"></span>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2 class="section__title">All Products in Database</h2>
+      <div style="overflow-x: auto; margin-top: 20px;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left;">
+          <thead>
+            <tr style="border-bottom: 1px solid var(--line);">
+              <th style="padding: 12px;">Image</th>
+              <th style="padding: 12px;">ID</th>
+              <th style="padding: 12px;">Name</th>
+              <th style="padding: 12px;">Category</th>
+              <th style="padding: 12px;">Price</th>
+              <th style="padding: 12px;">Stock</th>
+              <th style="padding: 12px;">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="manage-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
