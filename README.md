@@ -31,5 +31,5 @@ Threadline is a full-stack e-commerce clothing storefront and catalog management
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone <https://github.com/Mohamed-Waleed-07/E-Commerce-Clothig-Store>
    cd threadline
